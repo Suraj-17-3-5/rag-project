@@ -1,0 +1,6 @@
+Machine Learning is a subset of Artificial Intelligence.
+Types of Machine Learning : 
+Supervised Learning
+Unsupervised Learning
+Reinforcement Learning
+
